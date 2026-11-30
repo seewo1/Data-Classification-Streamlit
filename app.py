@@ -6,8 +6,8 @@ from sklearn.preprocessing import MinMaxScaler
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score
 
-st.set_page_config(page_title="KNN Churn / Gender", layout="wide")
-st.title("KNN: Churn и Gender")
+st.set_page_config(page_title="Классификация, метод KNN", layout="wide")
+st.title("Классификация, метод KNN")
 
 ID_COL = "customer_id"
 
